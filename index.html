@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="《影响力》七大原则在海外销售中的应用与销售流程使用顺序。">
+  <title>《影响力》七大原则｜海外销售应用表</title>
+  <style>
+    :root {
+      --ink: #171717;
+      --muted: #68645d;
+      --paper: #fff;
+      --wash: #f8f8f5;
+      --orange: #f08a24;
+      --orange-soft: #fff4e5;
+      --red: #df3d35;
+      --blue: #2f78d0;
+      --line: #d9d7d0;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+    button { font: inherit; }
+
+    .skip-link {
+      position: fixed;
+      left: 16px;
+      top: 12px;
+      z-index: 30;
+      transform: translateY(-160%);
+      padding: 9px 14px;
+      color: white;
+      background: var(--ink);
+      border-radius: 999px;
+      transition: transform .2s ease;
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(23,23,23,.12);
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(12px);
+    }
+    .topbar-inner {
+      width: min(var(--max), calc(100% - 40px));
+      min-height: 62px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+    .xiaohei-dot {
+      width: 25px;
+      height: 29px;
+      position: relative;
+      flex: 0 0 auto;
+      border-radius: 46% 54% 45% 49%;
+      background: var(--ink);
+      transform: rotate(-3deg);
+    }
+    .xiaohei-dot::before,
+    .xiaohei-dot::after {
+      content: "";
+      position: absolute;
+      top: 9px;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: white;
+    }
+    .xiaohei-dot::before { left: 7px; }
+    .xiaohei-dot::after { right: 7px; }
+    nav { display: flex; gap: 22px; font-size: 13px; color: var(--muted); }
+    nav a { text-decoration: none; }
+    nav a:hover { color: var(--orange); }
+
+    main { overflow: hidden; }
+    .hero {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+      padding: 78px 0 40px;
+    }
+    .hero-copy {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(400px, 1.1fr);
+      align-items: center;
+      gap: 32px;
+    }
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--orange);
+      font: 800 13px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    h1, h2 {
+      margin: 0;
+      font-family: "Kaiti SC", "STKaiti", "KaiTi", serif;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    h1 { font-size: clamp(44px, 6.5vw, 86px); letter-spacing: -.055em; }
+    h1 .accent {
+      position: relative;
+      display: inline-block;
+      color: var(--red);
+    }
+    h1 .accent::after {
+      content: "";
+      position: absolute;
+      left: 2%;
+      right: -2%;
+      bottom: -2px;
+      height: 8px;
+      border-top: 3px solid var(--orange);
+      border-radius: 50%;
+      transform: rotate(-1.5deg);
+    }
+    .lede {
+      max-width: 620px;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: clamp(16px, 1.5vw, 20px);
+    }
+    .hero-art { position: relative; }
+    .hero-art::before {
+      content: "7";
+      position: absolute;
+      right: 3%;
+      top: -16%;
+      z-index: -1;
+      color: #f3f2ed;
+      font: 900 clamp(160px, 20vw, 330px)/1 ui-monospace, monospace;
+    }
+    .hero-art img { width: 100%; mix-blend-mode: multiply; }
+    .hand-note {
+      width: fit-content;
+      margin: -12px 6% 0 auto;
+      color: var(--blue);
+      font-family: "Kaiti SC", "STKaiti", "KaiTi", serif;
+      font-size: 15px;
+      transform: rotate(-2deg);
+    }
+
+    .summary-strip {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 24px auto 96px;
+      display: grid;
+      grid-template-columns: auto repeat(5, 1fr);
+      align-items: center;
+      gap: 0;
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--ink);
+    }
+    .summary-strip > * { padding: 18px 14px; }
+    .summary-strip strong { color: var(--red); font-size: 24px; }
+    .summary-strip span { color: var(--muted); text-align: center; font-size: 13px; }
+    .summary-strip .arrow { color: var(--orange); font-size: 20px; }
+
+    .section {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+      padding: 0 0 112px;
+    }
+    .section-heading {
+      display: grid;
+      grid-template-columns: 92px 1fr auto;
+      align-items: end;
+      gap: 22px;
+      margin-bottom: 30px;
+    }
+    .section-number {
+      color: var(--orange);
+      font: 700 13px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: .15em;
+    }
+    h2 { font-size: clamp(34px, 4vw, 58px); letter-spacing: -.035em; }
+    .section-kicker { max-width: 270px; color: var(--muted); font-size: 14px; }
+
+    .table-wrap {
+      overflow: auto;
+      border: 1.5px solid var(--ink);
+      border-radius: 7px 13px 8px 11px;
+      box-shadow: 7px 7px 0 var(--orange-soft);
+    }
+    table {
+      width: 100%;
+      min-width: 980px;
+      border-collapse: collapse;
+      background: white;
+      text-align: left;
+    }
+    th, td { padding: 18px 20px; vertical-align: top; border-bottom: 1px solid var(--line); }
+    th {
+      color: var(--muted);
+      background: var(--wash);
+      font-size: 12px;
+      letter-spacing: .08em;
+    }
+    td { font-size: 14px; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr { transition: background .18s ease; }
+    tbody tr:hover { background: #fffaf2; }
+    .principle {
+      width: 128px;
+      color: var(--ink);
+      font-family: "Kaiti SC", "STKaiti", "KaiTi", serif;
+      font-size: 22px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .principle::before {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      margin-right: 9px;
+      border-radius: 50% 42% 51% 47%;
+      background: var(--orange);
+      vertical-align: 3px;
+    }
+    tbody tr:nth-child(4n + 2) .principle::before { background: var(--blue); }
+    tbody tr:nth-child(4n + 3) .principle::before { background: var(--red); }
+    .note { color: var(--muted); }
+
+    .flow-art {
+      margin: 0 0 42px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .flow-art img { width: 100%; }
+    .flow-table { min-width: 760px; }
+    .flow-table th:first-child, .flow-table td:first-child { width: 170px; }
+    .flow-table td:first-child {
+      color: var(--ink);
+      font-family: "Kaiti SC", "STKaiti", "KaiTi", serif;
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      display: inline-flex;
+      padding: 3px 9px;
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      border-radius: 999px 820px 930px 860px;
+      background: white;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    .tag.primary { color: #a74100; border-color: var(--orange); background: var(--orange-soft); }
+
+    .formula {
+      width: min(940px, calc(100% - 40px));
+      margin: 0 auto 100px;
+      padding: 40px clamp(24px, 5vw, 68px);
+      position: relative;
+      border: 2px solid var(--ink);
+      border-radius: 45% 6px 43% 9px / 8px 42% 10px 38%;
+      text-align: center;
+      font-family: "Kaiti SC", "STKaiti", "KaiTi", serif;
+      font-size: clamp(23px, 3.1vw, 42px);
+      font-weight: 800;
+    }
+    .formula b { color: var(--orange); }
+    .formula::before {
+      content: "最后记住";
+      position: absolute;
+      top: -17px;
+      left: 38px;
+      padding: 3px 12px;
+      color: white;
+      background: var(--ink);
+      font: 700 12px/1.8 ui-monospace, monospace;
+      transform: rotate(-2deg);
+    }
+
+    footer {
+      padding: 30px 20px 48px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 12px;
+    }
+
+    .reveal { opacity: 0; transform: translateY(18px); }
+    .reveal.visible { opacity: 1; transform: none; transition: opacity .6s ease, transform .6s ease; }
+
+    @media (max-width: 860px) {
+      nav { display: none; }
+      .hero { padding-top: 52px; }
+      .hero-copy { grid-template-columns: 1fr; }
+      .hero-art { margin-top: 16px; }
+      .summary-strip { grid-template-columns: auto repeat(3, 1fr); }
+      .summary-strip .arrow { display: none; }
+      .section-heading { grid-template-columns: 56px 1fr; }
+      .section-kicker { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      .topbar-inner, .hero, .section, .summary-strip { width: min(100% - 24px, var(--max)); }
+      h1 { font-size: 45px; }
+      .summary-strip { grid-template-columns: 1fr 1fr; margin-bottom: 72px; }
+      .summary-strip > * { padding: 13px 8px; }
+      .section { padding-bottom: 82px; }
+      .section-heading { grid-template-columns: 1fr; gap: 8px; }
+      .flow-art { margin-inline: -12px; }
+      .formula { width: calc(100% - 24px); margin-bottom: 72px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    @media print {
+      .topbar { position: static; }
+      .hero { padding-top: 36px; }
+      .reveal { opacity: 1; transform: none; }
+      .section { break-inside: avoid; padding-bottom: 54px; }
+      .table-wrap { overflow: visible; box-shadow: none; }
+      table { min-width: 0; }
+      th, td { padding: 10px; font-size: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><i class="xiaohei-dot" aria-hidden="true"></i>海外销售 · 影响力手册</div>
+      <nav aria-label="页面导航">
+        <a href="#principles">七大原则</a>
+        <a href="#flow">销售流程</a>
+        <a href="#formula">行动公式</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <div>
+          <p class="eyebrow">INFLUENCE × OVERSEAS SALES</p>
+          <h1>《影响力》<br><span class="accent">七大原则</span></h1>
+          <p class="lede">不是“说服客户下单”，而是帮助客户相信你、相信公司、相信方案，并愿意推动下一步。</p>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/01-seven-principles.png" alt="小黑操作七扇影响力之门，引导海外客户走向合作">
+          <figcaption class="hand-note">七扇门，不是七个套路 ↗</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="summary-strip" aria-label="核心路径">
+      <strong>核心路径</strong>
+      <span>先给价值</span><span class="arrow">→</span>
+      <span>获得确认</span><span class="arrow">→</span>
+      <span>降低风险</span>
+    </div>
+
+    <section class="section reveal" id="principles">
+      <div class="section-heading">
+        <span class="section-number">PART 01</span>
+        <h2>海外销售应用表</h2>
+        <p class="section-kicker">每条原则都对应一种客户顾虑，以及一个可以马上执行的销售动作。</p>
+      </div>
+
+      <div class="table-wrap" tabindex="0" aria-label="七大原则表格，可横向滚动">
+        <table>
+          <thead>
+            <tr>
+              <th>影响力原则</th>
+              <th>核心含义</th>
+              <th>海外销售中的应用</th>
+              <th>具体做法</th>
+              <th>注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="principle">互惠</td>
+              <td>先给予价值，对方更愿意回应。</td>
+              <td>在要求客户行动前，先帮助客户解决问题。</td>
+              <td>提供选型建议、产能测算、布局草案、风险提醒或相似案例。</td>
+              <td class="note">提供与客户项目相关的价值，不要只发通用资料。</td>
+            </tr>
+            <tr>
+              <td class="principle">承诺与一致</td>
+              <td>人倾向于保持与既有承诺一致。</td>
+              <td>把大订单拆成一系列容易确认的小步骤。</td>
+              <td>依次确认产品、袋型、重量、速度、预算、交期，并安排会议或寄样测试。</td>
+              <td class="note">每次沟通争取一个明确的下一步，并记录客户已确认事项。</td>
+            </tr>
+            <tr>
+              <td class="principle">社会认同</td>
+              <td>人会参考相似对象的选择。</td>
+              <td>用相似客户的成功经验降低采购风险。</td>
+              <td>展示同国家、同产品、同包装形式、同产能的案例及运行视频。</td>
+              <td class="note">案例越相似越有效；客户名称、Logo 和资料需获得授权。</td>
+            </tr>
+            <tr>
+              <td class="principle">权威</td>
+              <td>专业证据会提高可信度。</td>
+              <td>让客户相信供应商具备完成项目的能力。</td>
+              <td>提供认证、测试数据、技术方案、验收记录，并邀请工程师参加会议。</td>
+              <td class="note">不要只说“没问题”；应说明依据、条件与技术边界。</td>
+            </tr>
+            <tr>
+              <td class="principle">喜好</td>
+              <td>人更愿意与喜欢和信任的人合作。</td>
+              <td>建立舒服、稳定、个性化的长期沟通关系。</td>
+              <td>了解客户市场，记住其关注点，尊重时区、节日和沟通习惯。</td>
+              <td class="note">不必刻意讨好；重点是理解客户、真诚可靠、沟通省心。</td>
+            </tr>
+            <tr>
+              <td class="principle">稀缺</td>
+              <td>有限的机会更容易促使行动。</td>
+              <td>给客户一个真实、合理的决策时间点。</td>
+              <td>说明生产档期、价格有效期、原材料变化、运输周期和投产节点。</td>
+              <td class="note">只能使用真实稀缺，不能虚构涨价、订单或截止时间。</td>
+            </tr>
+            <tr>
+              <td class="principle">联盟／共同体</td>
+              <td>人更愿意帮助与自己属于同一阵营的人。</td>
+              <td>从“卖方”转变为客户项目团队的一员。</td>
+              <td>共同制定计划，准备内部汇报材料、投资回报分析和项目时间表。</td>
+              <td class="note">强调按期投产和降低风险等共同目标，而不是只强调拿订单。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section reveal" id="flow">
+      <div class="section-heading">
+        <span class="section-number">PART 02</span>
+        <h2>在销售流程中的使用顺序</h2>
+        <p class="section-kicker">订单不是被一次“说服”的，而是在每一站被逐步推进的。</p>
+      </div>
+
+      <figure class="flow-art">
+        <img src="assets/02-sales-flow.png" alt="多个小黑推动客户行李箱经过询盘、确认、方案、报价、评估、谈判和执行">
+      </figure>
+
+      <div class="table-wrap" tabindex="0" aria-label="销售流程表格，可横向滚动">
+        <table class="flow-table">
+          <thead>
+            <tr><th>销售阶段</th><th>重点原则</th><th>推荐动作</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>初次询盘</td>
+              <td><div class="tags"><span class="tag primary">互惠</span><span class="tag">喜好</span></div></td>
+              <td>快速回应，提供初步建议，并提出少量关键问题。</td>
+            </tr>
+            <tr>
+              <td>需求确认</td>
+              <td><div class="tags"><span class="tag primary">承诺与一致</span><span class="tag">权威</span></div></td>
+              <td>分步骤确认参数，用专业依据解释推荐方案。</td>
+            </tr>
+            <tr>
+              <td>方案与报价</td>
+              <td><div class="tags"><span class="tag primary">权威</span><span class="tag">社会认同</span></div></td>
+              <td>报价同时提供配置理由、案例、数据及假设条件。</td>
+            </tr>
+            <tr>
+              <td>客户评估</td>
+              <td><div class="tags"><span class="tag primary">社会认同</span><span class="tag">联盟</span></div></td>
+              <td>帮助客户比较方案，提供内部汇报所需材料。</td>
+            </tr>
+            <tr>
+              <td>跟进推进</td>
+              <td><div class="tags"><span class="tag primary">互惠</span><span class="tag">承诺与一致</span></div></td>
+              <td>每次提供新信息，并推动一个明确的小行动。</td>
+            </tr>
+            <tr>
+              <td>商务谈判</td>
+              <td><div class="tags"><span class="tag primary">稀缺</span><span class="tag">联盟</span></div></td>
+              <td>说明真实的价格和交期条件，围绕共同目标谈判。</td>
+            </tr>
+            <tr>
+              <td>成交与执行</td>
+              <td><div class="tags"><span class="tag primary">一致</span><span class="tag">联盟</span></div></td>
+              <td>将已确认事项落实到合同、生产、验收和交付计划。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="formula reveal" id="formula" aria-label="核心行动公式">
+      先给价值 → 获得小确认 → 提供证据 → 建立共同目标 → <b>推动下一步</b>
+    </section>
+  </main>
+
+  <footer>《影响力》七大原则 · 海外销售应用手册 · Ian Xiaohei illustration edition</footer>
+
+  <script>
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reveals = document.querySelectorAll('.reveal');
+    if (reduced || !('IntersectionObserver' in window)) {
+      reveals.forEach((item) => item.classList.add('visible'));
+    } else {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach((item) => observer.observe(item));
+    }
+  </script>
+</body>
+</html>
